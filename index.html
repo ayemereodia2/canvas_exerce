@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canvas Play</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Angles</p>
+      <h1>Dynamic angle illustration</h1>
+      <p>Select an angle to update the drawing on the board.</p>
+    </header>
+    <canvas id="board" width="600" height="360" aria-label="Angle illustration board">Your browser does not support Canvas.</canvas>
+    <div class="controls" aria-label="Select an angle">
+      <button type="button" data-angle="30">30°</button>
+      <button type="button" data-angle="60">60°</button>
+      <button type="button" data-angle="90">90°</button>
+      <button type="button" data-angle="120">120°</button>
+    </div>
+    <p class="hint">Implement the exercise in <code>src/main.ts</code>.</p>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
